@@ -137,3 +137,11 @@ build/
 input/
 indata/
 !indata/*test.txt
+
+# Rust / Cargo
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+input.txt
